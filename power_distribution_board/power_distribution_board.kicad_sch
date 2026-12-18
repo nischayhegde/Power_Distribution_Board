@@ -5411,18 +5411,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 3.81 -146.05)
-		(end 177.8 -120.65)
-		(stroke
-			(width 0.254)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1e0c95bb-d9af-4b21-9d74-dc81d862e6d2")
-	)
 	(text "1. Regen from the motors pushes VBUS up. R104 / R105 scale it down to VSENSE (about VBUS / 22.5).\n2. U103 compares VSENSE with the 2.5 V reference (U102). Above 56.3 V, CMP_OUT goes high.\n3. U104 turns Q101 on, which puts the brake resistor across VBUS and burns off the extra energy.\n4. Once VBUS falls below 55.3 V, CMP_OUT goes low again (R106 hysteresis) and Q101 turns off.\n5. If the brake resistor overheats (J102 opens) or J102 is unplugged, Q101 stays off."
 		(exclude_from_sim no)
 		(at 6.35 -214.63 0)
@@ -5457,30 +5445,6 @@
 			(justify left top)
 		)
 		(uuid "158eb048-5c46-4029-b8f3-12dd399f75f9")
-	)
-	(text "NOTES"
-		(exclude_from_sim no)
-		(at 6.35 -140.97 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "239f2b50-4461-4b3f-85a4-1b3afc4b1b4e")
-	)
-	(text "KEY PARTS"
-		(exclude_from_sim no)
-		(at 6.35 -189.23 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "292f367d-5ab0-498b-819f-310ebf71809c")
 	)
 	(text "2x FETs in parallel"
 		(exclude_from_sim no)
@@ -5600,18 +5564,6 @@
 			(justify bottom)
 		)
 		(uuid "bf966821-7a5f-4056-96e2-b52a1214e3a5")
-	)
-	(text "HOW IT WORKS"
-		(exclude_from_sim no)
-		(at 6.35 -217.17 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "dcb72583-6d9a-474f-94a4-ca77ae9c5cc0")
 	)
 	(text "1. VBUS: connect to the motor side of the main switch / fuse, so the chopper still works when the battery is cut off.\n2. Thresholds set for 13S Li-ion (54.6 V full): ON 56.3 V, OFF 55.3 V.\n    For 12S (50.4 V full) change R105 to 10.0k (ON 52.6 V, OFF 51.6 V).\n3. J101: off-board 2 ohm 50-100 W aluminium-housed brake resistor bolted to the chassis\n    (about 1.2 ohm if the full 50 A of regen is expected).\n4. J102: normally-closed bimetal thermal switch (~100 C) on the brake resistor. Open or unplugged = chopper disabled.\n5. Every part on VBUS must be rated >= 100 V (TVS D102 clamps at up to 93.6 V)."
 		(exclude_from_sim no)
