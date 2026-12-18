@@ -1,0 +1,31 @@
+# KiCad local history (KiCad keeps its own git repo here)
+.history/
+
+# KiCad lock, autosave and backup files
+~*.lck
+_autosave-*
+\#auto_saved_files#
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.bck
+*.000
+*~
+fp-info-cache
+
+# Per-user project settings (open sheets, layer visibility, window state)
+*.kicad_prl
+
+# Manual pre-change snapshots made before git; history now lives in git
+backup-*/
+
+# Generated outputs (regenerate from the schematic/PCB)
+*.net
+*.dsn
+*.ses
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
